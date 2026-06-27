@@ -6,6 +6,9 @@ Subcommands are explicitly registered in
 """
 
 # Standard
+import utils.http_session
+import utils.transport
+import utils.session
 import argparse
 import sys
 
